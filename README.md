@@ -8,8 +8,8 @@ I enjoy turning ideas into useful software — from full-stack web applications 
 
 [![GitHub](https://img.shields.io/badge/GitHub-Nayeem974-181717?style=for-the-badge&logo=github)](https://github.com/Nayeem974)
 [![Location](https://img.shields.io/badge/Location-Bangladesh-006A4E?style=for-the-badge)](https://en.wikipedia.org/wiki/Bangladesh)
-[![Facebook](https://img.shields.io/badge/Facebook-Connect-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1DcbN5W3ya/?mibextid=wwXIfr)
-[![Discord](https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/724177983979651093)
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1DcbN5W3ya/?mibextid=wwXIfr)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/724177983979651093)
 </div>
 
 ---
